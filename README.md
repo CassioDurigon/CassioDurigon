@@ -1,10 +1,28 @@
-- 👋 Hi, I’m @CassioDurigon
-- 👀 I’m interested in Learn programming and make projects
-- 🌱 I’m currently learning Programing Langages
-- 💞️ I’m looking to collaborate on Many projects
-- 📫 How to reach me: cassio.durigon02@gmail.com
+### 👋🏻 Hi there, I'm Cássio Durigon
 
-<!---
-CassioDurigon/CassioDurigon is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+**Computer Engineering Student | Full Stack Developer | Product Owner | Systems Analyst**
+
+I work at the intersection of product strategy and software engineering - building scalable web applications, integrating enterprise systems, and managing bare-metal Linux cloud infrastructure. Currently finishing my Computer Engineering degree at **Unoesc** (Joaçaba, SC, Brazil), where I also act as a Systems Analyst & Product Owner.
+
+---
+
+### 🛠️ Technologies & Skills
+
+#### **Backend & Web Development**
+- **Languages & Frameworks:** PHP (Laravel), Node.js (NestJS), TypeScript, JavaScript, Java
+- **Architecture & Standards:** Clean & Modular Code, RESTful APIs, Multi-tenant SaaS, Google OAuth & Workspace APIs
+
+#### **Databases**
+- **Relational:** MySQL, MariaDB, Oracle SQL (query optimization, schema design, ETL/integrations)
+
+#### **Cloud, DevOps & Infrastructure**
+- **Cloud & OS:** Oracle Cloud Infrastructure (OCI), Ubuntu Linux (Bare-Metal Administration)
+- **Web Servers & Security:** Nginx, Caddy, PHP-FPM, Let's Encrypt SSL, SSH Tunneling, tmux, Docker
+
+#### **Product & Management**
+- **Product Ownership:** Requirements Engineering, Agile/Scrum, QA, System Integrations (Moodle, Redmine, HubSpot, RD Station, Educare)
+
+---
+
+### 📩 Contact
+#### **E-mail:** cassio.durigon02@gmail.com
