@@ -30,6 +30,12 @@ I work at the intersection of product strategy and software engineering - buildi
 
 - [shirt-store](https://github.com/CassioDurigon/shirt-store): Modular store platform, shown with a soccer shirt store demo. Built with Laravel, MySQL, Blade and Vite. Customers browse the catalog, build a cart and finish the order through WhatsApp. The admin area handles orders, products, stock and settings, with Google sign-in.
 
+- **Axis** (private): Operations platform I built and run in production for my own projects, with Laravel and Docker on a Linux VPS. The code is private for now, and I plan to open it later.
+
+- **FutDesk** (private): Management system for amateur football groups, covering rosters, match scheduling and attendance. Built and tested with a real group. The code is private for now, and I may open it later.
+
+- More private projects run in production for my own businesses, like a live sports streaming overlay system. I can walk through any of them in a conversation, and some may be opened over time.
+
 ---
 
 ### 📩 Contact
