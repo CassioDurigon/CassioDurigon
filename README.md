@@ -24,5 +24,13 @@ I work at the intersection of product strategy and software engineering - buildi
 
 ---
 
+### 💼 Featured projects
+
+- [Capta](https://github.com/CassioDurigon/capta-showcase): CRM I built with Laravel for a university admissions team. It covers the sales funnel, campaigns, public forms, automations and integrations with Google Analytics 4, Meta Lead Ads, 3CX and WhatsApp. The code is private, and the linked repository shows how the system works.
+
+- [shirt-store](https://github.com/CassioDurigon/shirt-store): Modular store platform, shown with a soccer shirt store demo. Built with Laravel, MySQL, Blade and Vite. Customers browse the catalog, build a cart and finish the order through WhatsApp. The admin area handles orders, products, stock and settings, with Google sign-in.
+
+---
+
 ### 📩 Contact
 #### **E-mail:** cassio.durigon02@gmail.com
